@@ -154,7 +154,7 @@ function renderOrders() {
 
   if (aliHaiderOrders.length === 0) {
     ordersListEl.innerHTML =
-      '<p class="empty-cart">Abhi koi order enter nahi hua. Kisi bhi product ko "Add to Cart" karein!</p>';
+      '<p class="empty-cart">No orders placed yet. Add any item to your cart to see it here.</p>';
     return;
   }
 

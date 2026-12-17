@@ -1055,3 +1055,40 @@ body {
     align-items: flex-start;
   }
 }
+
+
+/* 3D Animated Store Title Badge in Hero */
+.hero-3d-badge {
+  display: inline-block;
+  margin-bottom: 18px;
+  perspective: 800px;
+}
+
+.hero-3d-text {
+  display: inline-block;
+  font-size: clamp(1rem, 2.2vw, 1.35rem);
+  font-weight: 900;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  padding: 8px 22px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.22), rgba(236, 72, 153, 0.18));
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  text-shadow:
+    0 1px 0 rgba(99, 102, 241, 0.9),
+    0 2px 0 rgba(79, 70, 229, 0.8),
+    0 6px 18px rgba(99, 102, 241, 0.55);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45), 0 0 24px rgba(99, 102, 241, 0.28);
+  animation: float3D 4.5s ease-in-out infinite;
+  transform-style: preserve-3d;
+}
+
+@keyframes float3D {
+  0%, 100% {
+    transform: rotateX(10deg) rotateY(-8deg) translateY(0);
+  }
+  50% {
+    transform: rotateX(-6deg) rotateY(8deg) translateY(-6px);
+  }
+}

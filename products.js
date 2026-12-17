@@ -11,7 +11,7 @@ const STORE_SECTIONS = [
         badge: "Trending",
         themeColor: "#6366f1",
         colorName: "Royal Indigo",
-        image: "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=700&q=80",
+        image: "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=1000&q=85",
         description: "Heavyweight brushed fleece hoodie with relaxed drop-shoulder modern fit."
       },
       {
@@ -41,7 +41,7 @@ const STORE_SECTIONS = [
         badge: "Hot",
         themeColor: "#f59e0b",
         colorName: "Solar Amber",
-        image: "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=700&q=80",
+        image: "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=1000&q=85",
         description: "Classic leather & wool varsity jacket with ribbed cuffs and lining."
       },
       {
@@ -51,7 +51,7 @@ const STORE_SECTIONS = [
         badge: "Premium",
         themeColor: "#06b6d4",
         colorName: "Arctic Cyan",
-        image: "https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&w=700&q=80",
+        image: "https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&w=1000&q=85",
         description: "Lightweight water-resistant jacket crafted for clean street layering."
       },
       {
@@ -61,7 +61,7 @@ const STORE_SECTIONS = [
         badge: "Luxury",
         themeColor: "#818cf8",
         colorName: "Charcoal",
-        image: "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&fit=crop&w=700&q=80",
+        image: "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&fit=crop&w=1000&q=85",
         description: "Tailored winter overcoat with double-breasted front and soft lining."
       },
       {
@@ -81,7 +81,7 @@ const STORE_SECTIONS = [
         badge: "Classic",
         themeColor: "#3b82f6",
         colorName: "Midnight Blue",
-        image: "https://images.unsplash.com/photo-1495105787522-5334e3ffa0ef?auto=format&fit=crop&w=700&q=80",
+        image: "https://images.unsplash.com/photo-1495105787522-5334e3ffa0ef?auto=format&fit=crop&w=1000&q=85",
         description: "Washed selvedge denim trucker jacket with metallic shank buttons."
       },
       {
